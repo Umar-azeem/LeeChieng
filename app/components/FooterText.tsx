@@ -72,7 +72,7 @@ const FooterText = () => {
       <hr className="border-gray-700 my-6 sm:my-10" />
       <div className="flex justify-end mt-4 sm:mt-0">
         <Image
-          src="/img/logoV.png"
+          src="/img/logo.png"
           alt="Equal Housing Opportunity"
           width={100}
           height={100}

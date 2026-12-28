@@ -97,7 +97,7 @@ Message:
 ${message || "No additional message provided."}
 
 ---
-This inquiry was sent from the Lee Chieng - Mortgage website.`,
+This inquiry was sent from the Lee Chieng - First Bank website.`,
     );
 
     window.open(
@@ -158,8 +158,8 @@ This inquiry was sent from the Lee Chieng - Mortgage website.`,
         />
         <div className="absolute inset-0 z-1 bg-[#021B2C] opacity-65" />
         <div className="relative z-10 max-w-4xl mx-auto px-4">
-          <p className="text-[#021B2C] uppercase tracking-[4px] font-bold text-xs sm:text-sm mb-3">
-            Licensed Mortgage Broker
+          <p className="text-white uppercase tracking-[4px] font-bold text-xs sm:text-sm mb-3">
+            Home Loan Advisor · First Bank
           </p>
           <h1 className="text-4xl sm:text-5xl font-bold tracking-tight mb-4">
             Contact Lee Chieng
@@ -181,20 +181,21 @@ This inquiry was sent from the Lee Chieng - Mortgage website.`,
                 Hi, I&apos;m Lee Chieng
               </h2>
               <p className="text-2xl font-semibold text-[#021B2C] mb-4">
-                Your Senior Loan Officer
+                Your Home Loan Advisor
               </p>
               <p className="text-gray-600 leading-relaxed text-[15px]">
-                Lee and his team are committed to putting you in the
-                &ldquo;right&rdquo; loan program for you (based on your unique
-                situation and specific goals)&hellip; at the lowest cost
-                possible. Remember, we have access to many loan programs to
-                consider!
+                Thank you for considering First Bank Mortgage for your homebuying
+                and refinancing needs. With more than 20 years of experience in
+                mortgage lending, I&apos;m passionate about helping homebuyers,
+                homeowners, and investors find financing solutions that fit their
+                unique needs and goals.
               </p>
               <p className="text-gray-600 leading-relaxed text-[15px] mt-4">
-                Lee is a true loan expert who prides himself on being a mortgage
-                &ldquo;advisor&rdquo;. Moreover, he wants to create long-term
-                relationships with each and every one of his clients&hellip; as
-                opposed to just a transactional focus.
+                I specialize in working with first-time homebuyers, self-employed
+                borrowers, retirees, and individuals navigating home financing
+                during or after a divorce. My approach is centered on education,
+                patience, and personalized guidance. Let&apos;s talk about your
+                goals and find the right path forward.
               </p>
             </div>
 
@@ -203,7 +204,7 @@ This inquiry was sent from the Lee Chieng - Mortgage website.`,
               <h3 className="font-semibold text-lg">Contact Me</h3>
 
               <a
-                href="tel:833-760-0828"
+                href="tel:+14155692119"
                 className="flex items-start gap-4 group"
               >
                 <div className="w-10 h-10 rounded-full bg-white border border-gray-300 flex items-center justify-center text-[#021B2C] shrink-0 group-hover:bg-[#021B2C] group-hover:text-white transition">
@@ -232,21 +233,26 @@ This inquiry was sent from the Lee Chieng - Mortgage website.`,
                 </div>
               </a>
 
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 rounded-full bg-white border border-gray-300 flex items-center justify-center text-[#021B2C] shrink-0">
+              <a
+                href="https://maps.google.com/?q=790+E+Campbell+Ave+Campbell+CA+95008"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-start gap-4 group"
+              >
+                <div className="w-10 h-10 rounded-full bg-white border border-gray-300 flex items-center justify-center text-[#021B2C] shrink-0 group-hover:bg-[#021B2C] group-hover:text-white transition">
                   <MapPin className="w-4 h-4" />
                 </div>
                 <div>
-                  <p className="font-bold text-md text-gray-900 leading-tight">
+                  <p className="font-bold text-md text-gray-900 leading-tight group-hover:text-[#021B2C] transition">
                     Office Location
                   </p>
                   <p className="text-gray-600 text-sm mt-1">
-                    10991 N. De Anza Blvd.
+                    790 E. Campbell Ave.
                     <br />
-                    #A, Cupertino, CA 95014
+                    Campbell, CA 95008
                   </p>
                 </div>
-              </div>
+              </a>
 
               <div className="flex items-start gap-4">
                 <div className="w-10 h-10 rounded-full bg-white border border-gray-300 flex items-center justify-center text-[#021B2C] shrink-0">
@@ -286,8 +292,8 @@ This inquiry was sent from the Lee Chieng - Mortgage website.`,
 
             <div className="border-t border-gray-300 pt-8">
               <p className="text-sm text-gray-500">
-                <span className="font-semibold">NMLS ID:</span> # NMLS# 339727,
-                CA DRE#01881231, AZ#1040124
+                <span className="font-semibold">NMLS ID:</span> 339727 · First
+                Bank
               </p>
             </div>
           </div>
@@ -307,7 +313,7 @@ This inquiry was sent from the Lee Chieng - Mortgage website.`,
                   LChieng@gmccloan.com
                 </a>
                 <a
-                  href="tel:833-760-0828"
+                  href="tel:+14155692119"
                   className="flex items-center gap-2 text-xs text-slate-600 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-full transition-colors"
                 >
                   <Phone className="w-3.5 h-3.5" />
@@ -459,9 +465,8 @@ This inquiry was sent from the Lee Chieng - Mortgage website.`,
                     <option value="Commercial Real Estate Finance options">
                       Commercial Real Estate Finance options
                     </option>
-                    <option value="First Bank Corporation Home or Commercial Finance Questions">
-                      First Bank Corporation Home or Commercial Finance
-                      Questions
+                    <option value="First Bank Home or Commercial Finance Questions">
+                      First Bank Home or Commercial Finance Questions
                     </option>
                   </select>
                 </div>
@@ -503,12 +508,21 @@ This inquiry was sent from the Lee Chieng - Mortgage website.`,
       <footer className="bg-white border-t border-gray-200 py-12 text-xs text-gray-500 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto space-y-4">
           <div className="flex flex-wrap items-start gap-x-6 gap-y-2 font-medium text-gray-700 text-sm">
-            <span>NMLS ID:339727 790 E. Campbell Ave. Campbell, CA 95008</span>
+            <span>
+              Lee Chieng · Home Loan Advisor · NMLS ID 339727 · First Bank ·
+              790 E. Campbell Ave. Campbell, CA 95008
+            </span>
             <a
-              href="tel:833-760-0828"
+              href="tel:+14155692119"
               className="hover:text-[#021B2C] transition"
             >
               (415) 569-2119
+            </a>
+            <a
+              href="mailto:LChieng@gmccloan.com"
+              className="hover:text-[#021B2C] transition"
+            >
+              LChieng@gmccloan.com
             </a>
             <a
               href="https://www.nmlsconsumeraccess.org"

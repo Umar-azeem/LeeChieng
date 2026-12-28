@@ -90,14 +90,14 @@ export default function AboutPage() {
 
   const loanPrograms = [
     {
-      title: "GMCC Mortgage Programs",
+      title: "First Bank Mortgage Programs",
       description:
-        "Discover GMCC's tailored mortgage solutions and explore a range of programs to find the perfect fit for your homeownership goals.",
+        "Discover First Bank's tailored mortgage solutions and explore a range of programs to find the perfect fit for your homeownership goals.",
     },
     {
-      title: "The GMCC Advantage",
+      title: "The First Bank Advantage",
       description:
-        "By partnering with GMCC, my services provide access to secondary capital. This means top-notch expertise and a wide array of mortgage programs that you will not find elsewhere.",
+        "By partnering with First Bank, my services provide access to secondary capital. This means top-notch expertise and a wide array of mortgage programs that you will not find elsewhere.",
     },
     {
       title: "Industry-Leading Expertise",
@@ -167,21 +167,19 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <p className="text-white font-bold tracking-[4px] text-sm mb-4">
-                Certified Mortgage Advisor
+                Home Loan Advisor
               </p>
-              <p className="text-white text-sm mb-2">
-                NMLS #NMLS# 339727, CA DRE#01881231, AZ#1040124
+              <p className="text-white text-sm mb-4">
+                NMLS ID 339727 · First Bank
               </p>
-              <p className="text-white text-sm mb-2">CA DRE# 01881231</p>
-              <p className="text-white text-sm mb-4">AZ# 1040124</p>
               <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight mb-6">
                 Lee Chieng
               </h1>
               <p className="text-gray-200 text-lg max-w-xl mb-2">
-                10991 N. De Anza Blvd. 
+                790 E. Campbell Ave.
               </p>
               <p className="text-gray-200 text-lg max-w-xl mb-6">
-                #A, Cupertino, CA 95014
+                Campbell, CA 95008
               </p>
               <div className="flex flex-wrap gap-4">
                 <Link href="/contact-us">
@@ -202,7 +200,7 @@ export default function AboutPage() {
                 <div className="absolute inset-0 rounded-full bg-[#021B2C]/95 animate-pulse" />
                 <Image
                   src="/img/lee.png"
-                  alt="Lee Chieng - Certified Mortgage Advisor"
+                  alt="Lee Chieng - Home Loan Advisor"
                   fill
                   className="rounded-full object-cover border-4 border-white/20 shadow-2xl"
                   priority
@@ -217,22 +215,25 @@ export default function AboutPage() {
       </div>
 
       <div className="container mx-auto max-w-7xl px-4 py-12 md:py-16">
-        {/* About Lee Chieng - Updated with new intro */}
+        {/* About Lee Chieng - Updated bio */}
         <section className="mb-16">
           <div className="text-center max-w-4xl mx-auto mb-10">
             <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
               Let's Get Introduced
             </h2>
             <p className="text-xl text-gray-700 font-medium mb-4">
-              "Hi, I'm Lee, A Dedicated Mortgage Loan Officer Here to Make Your
-              Homeownership Dreams a Reality!"
+              "Hi, I'm Lee, a dedicated Home Loan Advisor at First Bank — here
+              to make your homeownership dreams a reality!"
             </p>
             <p className="text-gray-600 leading-relaxed">
-              With over 20 years of experience in the mortgage industry, I've
-              had the privilege of helping countless families achieve their
-              dream of homeownership. My journey has been fueled by a passion
-              for making a positive impact in people's lives. Let's embark on
-              this journey together.
+              Thank you for considering First Bank Mortgage for your homebuying
+              and refinancing needs. With more than 20 years of experience in
+              mortgage lending, I'm passionate about helping homebuyers,
+              homeowners, and investors find financing solutions that fit their
+              unique needs and goals. Whether you're buying your first home,
+              refinancing, investing in real estate, or navigating a more
+              complex financial situation, I'm here to make the mortgage process
+              easier to understand and help you move forward with confidence.
             </p>
           </div>
 
@@ -262,6 +263,13 @@ export default function AboutPage() {
                 My Offer To You
               </h3>
               <p className="text-gray-700 leading-relaxed mb-4">
+                I specialize in working with first-time homebuyers, self-employed
+                borrowers, retirees, and individuals navigating home financing
+                during or after a divorce. My approach is centered on education,
+                patience, and personalized guidance. Let's talk about your goals
+                and find the right path forward.
+              </p>
+              <p className="text-gray-700 leading-relaxed mb-4">
                 With over 20 years of experience, I offer expert guidance,
                 personalized solutions, and a commitment to making your
                 homeownership journey smooth and successful.
@@ -271,18 +279,11 @@ export default function AboutPage() {
                 enjoyable as possible, whether you're purchasing a new home or
                 refinancing.
               </p>
-              <p className="text-gray-700 leading-relaxed mb-4">
-                Originally from Augusta, I graduated from the University of
-                Georgia with a degree in Economics. I spent nine years living in
-                Atlanta, where I met my wife, before returning to Augusta to
-                begin my career as a mortgage lender. We have two sons, Daniel
-                (22) and Shaw (21).
-              </p>
               <p className="text-gray-700 leading-relaxed font-medium">
                 If you want a mortgage experience that's professional, personal,
                 and even a little fun, give me a call.
               </p>
-              <div className="mt-6 flex items-center gap-4">
+              <div className="mt-6 flex flex-wrap items-center gap-4">
                 <a
                   href="tel:+14155692119"
                   className="text-[#021B2C] font-medium flex items-center gap-2"
@@ -306,18 +307,21 @@ export default function AboutPage() {
               </h3>
               <div className="space-y-4">
                 <div>
-                  <h4 className="font-medium text-[#021B2C] text-sm">GMCC</h4>
+                  <h4 className="font-medium text-[#021B2C] text-sm">
+                    First Bank
+                  </h4>
                   <p className="text-gray-600 text-xs leading-relaxed">
-                    GMCC Mortgage Programs offer tailored mortgage solutions to
-                    find the perfect fit for your homeownership goals.
+                    First Bank Mortgage Programs offer tailored mortgage
+                    solutions to find the perfect fit for your homeownership
+                    goals.
                   </p>
                 </div>
                 <div className="border-t border-gray-100 pt-3">
                   <h4 className="font-medium text-[#021B2C] text-sm">
-                    The GMCC Advantage
+                    The First Bank Advantage
                   </h4>
                   <p className="text-gray-600 text-xs leading-relaxed">
-                    By partnering with GMCC, my services provide access to
+                    By partnering with First Bank, my services provide access to
                     secondary capital, top-notch expertise, and a wide array of
                     mortgage programs you will not find elsewhere.
                   </p>
@@ -327,7 +331,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Values Section - Updated with new values */}
+        {/* Values Section */}
         <section className="mb-16 bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
           <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4 text-center">
             Why Choose Me?
@@ -378,7 +382,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* Loan Programs - Updated with GMCC info */}
+        {/* Loan Programs */}
         <section className="mb-16">
           <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6">
             Loan Programs & Expertise
@@ -487,7 +491,7 @@ export default function AboutPage() {
           </div>
         </section>
 
-        {/* FAQs - Updated with new questions */}
+        {/* FAQs */}
         <section className="mb-16">
           <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mb-4">
             Your Questions Answered
@@ -555,9 +559,8 @@ export default function AboutPage() {
 
         <div className="mt-8 p-4 bg-gray-50 rounded-lg border border-gray-200">
           <p className="text-xs text-gray-500 text-center leading-relaxed">
-            Lee Chieng is a licensed mortgage professional. NMLS #NMLS# 339727,
-            CA DRE#01881231, AZ#1040124, CA DRE# 01881231, AZ# 1040124. Loan
-            approvals are subject to underwriting guidelines. Equal Housing
+            Lee Chieng is a Home Loan Advisor at First Bank. NMLS ID 339727.
+            Loan approvals are subject to underwriting guidelines. Equal Housing
             Lender.
           </p>
         </div>

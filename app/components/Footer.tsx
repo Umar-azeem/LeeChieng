@@ -139,14 +139,14 @@ export default function Footer() {
               unoptimized
             />
             <a
-              href="https://maps.google.com/?q=1601+S+De+Anza+Blvd+%23260+Cupertino+CA+95014"
+              href="https://maps.google.com/?q=790+E+Campbell+Ave+Campbell+CA+95008"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:text-gray-300 transition-colors flex flex-col items-start gap-1"
             >
-              10991 N. De Anza Blvd.
+              790 E. Campbell Ave.
               <br />
-               #A, Cupertino, CA 95014
+              Campbell, CA 95008
             </a>
           </p>
           {/* Social Links Row */}
@@ -166,7 +166,7 @@ export default function Footer() {
           </div>
         </div>
 
-        {/* logoV + Scroll-to-top Column */}
+        {/* logo + Scroll-to-top Column */}
         <div className="flex flex-row-reverse md:flex-col items-center md:items-end justify-between md:justify-end gap-6 md:gap-0">
           <button
             onClick={scrollToTop}
@@ -185,8 +185,8 @@ export default function Footer() {
 
           <div className="flex flex-col items-center md:mt-20">
             <Image
-              src="/img/logoV.png"
-              alt="Lee Chieng logoV"
+              src="/img/logo.png"
+              alt="Lee Chieng logo"
               width={100}
               height={100}
               className="w-32 h-auto"

@@ -185,8 +185,8 @@ function NavigationMenuDemo() {
             <div className="flex h-20 items-center border-b border-white/10  px-2">
               <Link href="/" onClick={() => setIsOpen(false)}>
                 <Image
-                  src="/img/logoV.png"
-                  alt="logoV"
+                  src="/img/logo.png"
+                  alt="logo"
                   width={100}
                   height={100}
                   className="w-32 h-18 object-contain"
@@ -269,8 +269,8 @@ function NavigationMenuDemo() {
               <div className="flex h-10 items-center  ">
                 <Link href="/" onClick={() => setIsOpen(false)}>
                   <Image
-                    src="/img/logoV.png"
-                    alt="logoV"
+                    src="/img/logo.png"
+                    alt="logo"
                     width={140}
                     height={80}
                     className="w-32 h-24 object-contain"
