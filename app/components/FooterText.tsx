@@ -33,25 +33,25 @@ const FooterText = () => {
           the fixed period: ARMs assume 30-year term.
         </p>
         <p className="text-sm">
-          First Bank Corporation Corporation and eMeta Funding are licensed in
-          the following state: Alabama – NMLS: 23260, Arkansas – NMLS: 129989,
-          Arizona – NMLS: 1026178, California CFL – NMLS: 60DBO-66060,
-          California DRE – NMLS: 01509029, Colorado – NMLS: 254895, Connecticut
-          – NMLS: 254895, Delaware – NMLS: 038061, Florida – NMLS: MLD2191,
-          Georgia – NMLS – 254895, Hawaii – NMLS: HI-254895, Idaho- NMLS:
-          MBL-2080254895, Illinois – NMLS: MB.6761662, Indiana – NMLS: None,
-          Iowa – NMLS: 2022-0038, Kansas- NMLS: MC.0025844, Kentucky – NMLS:
-          MC782027, Louisiana – NMLS: 254895, Maryland – NMLS: 254895, Maine-
-          NMLS: 254895, Massachusetts – NMLS: MC254895, Michigan NMLS:
-          FR0024243, Minnesota – NMLS: MO-MN-254895, Mississippi – NMLS:254895,
-          Missouri – NMLS: 254895, Montana – NMLS: 254895, Nevada – NMLS: 5419,
-          Nebraska – NMLS: 254895, New Hampshire, New Jersey – NMLS: 254895, New
-          Mexico: NMLS – 254895: New York – NMLS: LMB 110903, North Carolina –
-          NMLS: L-208502, North Dakota – NMLS; MB104140, Oklahoma – NMLS:
-          ML014608, Ohio – NMLS: RM.804881.000, Oregon – NMLS: 254895,
-          Pennsylvania – NMLS: 96566, Rhode Island – NMLS: None, South Carolina
-          – NMLS: 254895, Tennessee – NMLS: 254895, Texas – NMLS: 254895, Utah –
-          NMLS: 12679832,
+          First Bank Corporation and eMeta Funding are licensed in the following
+          state: Alabama – NMLS: 23260, Arkansas – NMLS: 129989, Arizona –
+          NMLS: 1026178, California CFL – NMLS: 60DBO-66060, California DRE –
+          NMLS: 01509029, Colorado – NMLS: 254895, Connecticut – NMLS: 254895,
+          Delaware – NMLS: 038061, Florida – NMLS: MLD2191, Georgia – NMLS –
+          254895, Hawaii – NMLS: HI-254895, Idaho- NMLS: MBL-2080254895,
+          Illinois – NMLS: MB.6761662, Indiana – NMLS: None, Iowa – NMLS:
+          2022-0038, Kansas- NMLS: MC.0025844, Kentucky – NMLS: MC782027,
+          Louisiana – NMLS: 254895, Maryland – NMLS: 254895, Maine- NMLS:
+          254895, Massachusetts – NMLS: MC254895, Michigan NMLS: FR0024243,
+          Minnesota – NMLS: MO-MN-254895, Mississippi – NMLS:254895, Missouri –
+          NMLS: 254895, Montana – NMLS: 254895, Nevada – NMLS: 5419, Nebraska –
+          NMLS: 254895, New Hampshire, New Jersey – NMLS: 254895, New Mexico:
+          NMLS – 254895: New York – NMLS: LMB 110903, North Carolina – NMLS:
+          L-208502, North Dakota – NMLS; MB104140, Oklahoma – NMLS: ML014608,
+          Ohio – NMLS: RM.804881.000, Oregon – NMLS: 254895, Pennsylvania –
+          NMLS: 96566, Rhode Island – NMLS: None, South Carolina – NMLS:
+          254895, Tennessee – NMLS: 254895, Texas – NMLS: 254895, Utah – NMLS:
+          12679832,
         </p>
         <p className="text-sm">
           Vermont – NMLS: LL-254895, Virginia – NMLS: MC-7314, Washington –
@@ -62,10 +62,10 @@ const FooterText = () => {
           below:
           https://www.sml.texas.gov/wp-content/uploads/2021/07/rmlo_81_200_c_recovery_fund_notice.pdf
           First Bank Corporation 1350 Bayshore Hwy Ste 740, Burlingame CA 94010
-          Ph: 650-340-7800SSS
+          Ph: 650-340-7800
         </p>
         <p className="mt-6">
-          © {currentYear} Price Mortgage, LLC. All rights reserved.
+          © {currentYear} First Bank. All rights reserved.
         </p>
       </div>
 
