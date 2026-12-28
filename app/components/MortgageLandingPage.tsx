@@ -53,15 +53,15 @@ const MortgageLandingPage = () => {
               </h1>
             </div>
             <p className="text-sm sm:text-base text-gray-200 mb-10 mt-5 max-w-xl mx-auto lg:mx-0 leading-relaxed">
-              Welcome to General Mortgage Capital Corporation – Lee Chieng
-              Mortgage Advisor! With 20+ years of experience, I help buyers,
-              homeowners, and investors find financing solutions. As a Mortgage
-              Broker and Mortgage Loan Officer based in Cupertino, I serve
-              clients all over CA. Services include First Time Homebuyer Loans,
-              home mortgages, Conventional Loans, FHA Loan lender programs, VA
-              Loans, zero down payment Loans, self-employed Loans, Non-QM loans,
-              DSCR Loans, Investor Mortgages, Reverse Mortgages, and Divorce
-              Mortgage solutions.
+              Welcome to First Bank Corporation – Lee Chieng Mortgage Advisor!
+              With 20+ years of experience, I help buyers, homeowners, and
+              investors find financing solutions. As a Mortgage Broker and
+              Mortgage Loan Officer based in Cupertino, I serve clients all over
+              CA. Services include First Time Homebuyer Loans, home mortgages,
+              Conventional Loans, FHA Loan lender programs, VA Loans, zero down
+              payment Loans, self-employed Loans, Non-QM loans, DSCR Loans,
+              Investor Mortgages, Reverse Mortgages, and Divorce Mortgage
+              solutions.
             </p>
 
             <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-4">
@@ -143,7 +143,7 @@ const MortgageLandingPage = () => {
                   Senior Loan Officer
                 </p>
                 <p className="text-gray-500 text-xs mb-1">
-                  NMLS ID: NMLS# 339727, CA DRE#01881231, AZ#1040124
+                  NMLS ID:339727 790 E. Campbell Ave. Campbell, CA 95008
                 </p>
                 <div className="flex items-center gap-3 w-full">
                   <a

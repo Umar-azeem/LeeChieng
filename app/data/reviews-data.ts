@@ -42,7 +42,7 @@ export const reviewsData = {
       rating: 5.0,
       title: "Low Mortgage Fees and Excellent Service",
       content:
-        "FAST, FAST and FAST! I closed on my VA Refinance with Lee Chieng  of Columbia Missouri in only 12 days. And talk about 'building trust' - Billy was extremely knowledgeable about mortgages in general and my VA Streamline loan in particular. He was also very communicative every step of the way, which was a huge relief. I couldn't be happier.",
+        "FAST, FAST and FAST! I closed on my VA Refinance with Lee Chieng  of Columbia Missouri in only 12 days. And talk about 'building trust' - Billy was extremely knowledgeable about mortgages in First Bank Corporation and my VA Streamline loan in particular. He was also very communicative every step of the way, which was a huge relief. I couldn't be happier.",
       tags: ["Refinance", "VA", "Fast closing"],
       response:
         "Steven D!!!! The fastest home loan I've ever closed in my 13 years of lending. Literally we had such a sharp and complete Mortgage Loan file going into underwriting. I can't even thank you enough for your detailed mindset and the way you operate. I know we got off topic once in a while but I really appreciated our talks and truly feel like I know you. From one veteran to another, from one guy to another, I appreciate YOU for giving me the chance to get this done for you even after the other lender put on the pressure. I enjoyed showing you lower costs and a better process. Please call or text my Cell phone for any Finance or interest rate questions or one-offs any time: 573-881-5436 Very Respectfully, Lee Chieng , NMLS 384700",

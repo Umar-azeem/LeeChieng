@@ -125,7 +125,7 @@ const Loan: React.FC = () => {
               <p className="text-gray-800 mt-2 text-xs">Senior Loan Officer </p>
 
               <p className="text-gray-800 text-xs mt-2">
-                NMLS ID: NMLS# 339727, CA DRE#01881231, AZ#1040124{" "}
+                NMLS ID:339727 790 E. Campbell Ave. Campbell, CA 95008{" "}
               </p>
             </div>
           </div>

@@ -459,8 +459,9 @@ This inquiry was sent from the Lee Chieng - Mortgage website.`,
                     <option value="Commercial Real Estate Finance options">
                       Commercial Real Estate Finance options
                     </option>
-                    <option value="General Home or Commercial Finance Questions">
-                      General Home or Commercial Finance Questions
+                    <option value="First Bank Corporation Home or Commercial Finance Questions">
+                      First Bank Corporation Home or Commercial Finance
+                      Questions
                     </option>
                   </select>
                 </div>
@@ -502,7 +503,7 @@ This inquiry was sent from the Lee Chieng - Mortgage website.`,
       <footer className="bg-white border-t border-gray-200 py-12 text-xs text-gray-500 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto space-y-4">
           <div className="flex flex-wrap items-start gap-x-6 gap-y-2 font-medium text-gray-700 text-sm">
-            <span>NMLS ID: NMLS# 339727, CA DRE#01881231, AZ#1040124</span>
+            <span>NMLS ID:339727 790 E. Campbell Ave. Campbell, CA 95008</span>
             <a
               href="tel:833-760-0828"
               className="hover:text-[#021B2C] transition"
