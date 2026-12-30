@@ -22,17 +22,18 @@ function Intro() {
               mortgage lending, I{`'`}m passionate about helping homebuyers,
               homeowners, and investors find financing solutions that fit their
               unique needs and goals. Whether you{`'`}re buying your first home,
-              refinancing, investing in real estate, or navigating a more complex
-              financial situation, I{`'`}m here to make the mortgage process
-              easier to understand and help you move forward with confidence.
+              refinancing, investing in real estate, or navigating a more
+              complex financial situation, I{`'`}m here to make the mortgage
+              process easier to understand and help you move forward with
+              confidence.
             </p>
 
             <p className="text-gray-600 leading-relaxed text-center max-w-3xl mx-auto">
               I specialize in working with first-time homebuyers, self-employed
               borrowers, retirees, and individuals navigating home financing
               during or after a divorce. My approach is centered on education,
-              patience, and personalized guidance. Let{`'`}s talk about your goals
-              and find the right path forward.
+              patience, and personalized guidance. Let{`'`}s talk about your
+              goals and find the right path forward.
             </p>
           </div>
 
@@ -65,10 +66,10 @@ function Intro() {
                 (415) 569-2119
               </a>
               <a
-                href="mailto:LChieng@gmccloan.com"
+                href="mailto:leeping.chieng@fbol.com"
                 className="text-[#021B2C] font-medium hover:underline break-all"
               >
-                LChieng@gmccloan.com
+                leeping.chieng@fbol.com
               </a>
             </div>
           </div>

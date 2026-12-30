@@ -101,7 +101,7 @@ This inquiry was sent from the Lee Chieng - First Bank website.`,
     );
 
     window.open(
-      `mailto:LChieng@gmccloan.com?subject=${emailSubject}&body=${emailBody}`,
+      `mailto:leeping.chieng@fbol.com?subject=${emailSubject}&body=${emailBody}`,
       "_blank",
     );
 
@@ -125,10 +125,10 @@ This inquiry was sent from the Lee Chieng - First Bank website.`,
           <p className="text-slate-500 text-sm mb-6">
             If it didn&apos;t open, please contact us directly at{" "}
             <a
-              href="mailto:LChieng@gmccloan.com"
+              href="mailto:leeping.chieng@fbol.com"
               className="text-[#021B2C] underline font-medium"
             >
-              LChieng@gmccloan.com
+              leeping.chieng@fbol.com
             </a>
           </p>
           <Button
@@ -184,18 +184,19 @@ This inquiry was sent from the Lee Chieng - First Bank website.`,
                 Your Home Loan Advisor
               </p>
               <p className="text-gray-600 leading-relaxed text-[15px]">
-                Thank you for considering First Bank Mortgage for your homebuying
-                and refinancing needs. With more than 20 years of experience in
-                mortgage lending, I&apos;m passionate about helping homebuyers,
-                homeowners, and investors find financing solutions that fit their
-                unique needs and goals.
+                Thank you for considering First Bank Mortgage for your
+                homebuying and refinancing needs. With more than 20 years of
+                experience in mortgage lending, I&apos;m passionate about
+                helping homebuyers, homeowners, and investors find financing
+                solutions that fit their unique needs and goals.
               </p>
               <p className="text-gray-600 leading-relaxed text-[15px] mt-4">
-                I specialize in working with first-time homebuyers, self-employed
-                borrowers, retirees, and individuals navigating home financing
-                during or after a divorce. My approach is centered on education,
-                patience, and personalized guidance. Let&apos;s talk about your
-                goals and find the right path forward.
+                I specialize in working with first-time homebuyers,
+                self-employed borrowers, retirees, and individuals navigating
+                home financing during or after a divorce. My approach is
+                centered on education, patience, and personalized guidance.
+                Let&apos;s talk about your goals and find the right path
+                forward.
               </p>
             </div>
 
@@ -219,7 +220,7 @@ This inquiry was sent from the Lee Chieng - First Bank website.`,
               </a>
 
               <a
-                href="mailto:LChieng@gmccloan.com"
+                href="mailto:leeping.chieng@fbol.com"
                 className="flex items-start gap-4 group"
               >
                 <div className="w-10 h-10 rounded-full bg-white border border-gray-300 flex items-center justify-center text-[#021B2C] shrink-0 group-hover:bg-[#021B2C] group-hover:text-white transition">
@@ -227,7 +228,7 @@ This inquiry was sent from the Lee Chieng - First Bank website.`,
                 </div>
                 <div>
                   <p className="font-bold text-lg text-gray-900 leading-tight group-hover:text-[#021B2C] transition break-all">
-                    LChieng@gmccloan.com
+                    leeping.chieng@fbol.com
                   </p>
                   <p className="text-gray-500 text-xs mt-1">Email</p>
                 </div>
@@ -306,11 +307,11 @@ This inquiry was sent from the Lee Chieng - First Bank website.`,
 
               <div className="flex flex-wrap gap-3 mb-6">
                 <a
-                  href="mailto:LChieng@gmccloan.com"
+                  href="mailto:leeping.chieng@fbol.com"
                   className="flex items-center gap-2 text-xs text-slate-600 bg-slate-100 hover:bg-slate-200 px-3 py-1.5 rounded-full transition-colors"
                 >
                   <Mail className="w-3.5 h-3.5" />
-                  LChieng@gmccloan.com
+                  leeping.chieng@fbol.com
                 </a>
                 <a
                   href="tel:+14155692119"
@@ -509,8 +510,8 @@ This inquiry was sent from the Lee Chieng - First Bank website.`,
         <div className="max-w-7xl mx-auto space-y-4">
           <div className="flex flex-wrap items-start gap-x-6 gap-y-2 font-medium text-gray-700 text-sm">
             <span>
-              Lee Chieng · Home Loan Advisor · NMLS ID 339727 · First Bank ·
-              790 E. Campbell Ave. Campbell, CA 95008
+              Lee Chieng · Home Loan Advisor · NMLS ID 339727 · First Bank · 790
+              E. Campbell Ave. Campbell, CA 95008
             </span>
             <a
               href="tel:+14155692119"
@@ -519,10 +520,10 @@ This inquiry was sent from the Lee Chieng - First Bank website.`,
               (415) 569-2119
             </a>
             <a
-              href="mailto:LChieng@gmccloan.com"
+              href="mailto:leeping.chieng@fbol.com"
               className="hover:text-[#021B2C] transition"
             >
-              LChieng@gmccloan.com
+              leeping.chieng@fbol.com
             </a>
             <a
               href="https://www.nmlsconsumeraccess.org"

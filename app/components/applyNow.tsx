@@ -22,7 +22,7 @@ const ApplyNow: React.FC = () => {
     {
       name: "Lee Chieng ",
       phone: "+1 (415) 569-2119",
-      email: "LChieng@gmccloan.com",
+      email: "leeping.chieng@fbol.com",
     },
   ];
 
@@ -163,10 +163,10 @@ const ApplyNow: React.FC = () => {
                   <span className="flex items-center gap-1.5">
                     <Mail className="h-4 w-4 text-[#021B2C]" />
                     <a
-                      href="mailto:LChieng@gmccloan.com"
+                      href="mailto:leeping.chieng@fbol.com"
                       className="hover:text-[#021B2C] transition-colors"
                     >
-                      LChieng@gmccloan.com
+                      leeping.chieng@fbol.com
                     </a>
                   </span>
                   <span className="hidden sm:block text-gray-300">|</span>

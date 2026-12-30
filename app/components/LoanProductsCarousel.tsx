@@ -111,7 +111,7 @@ const AboutLeePage: React.FC = () => {
                 </div>
                 <div className="flex items-center gap-2 bg-white p-3 rounded-lg shadow-sm">
                   <Mail size={18} className="text-[#021B2C]" />
-                  <span className="font-medium">LChieng@gmccloan.com</span>
+                  <span className="font-medium">leeping.chieng@fbol.com</span>
                 </div>
               </div>
               <p className="text-sm text-gray-500 mt-4">
@@ -232,7 +232,7 @@ const AboutLeePage: React.FC = () => {
             </div>
             <div className="flex items-center gap-3 bg-white/10 px-6 py-3 rounded-full backdrop-blur-sm">
               <Mail size={20} />
-              <span className="font-medium">LChieng@gmccloan.com</span>
+              <span className="font-medium">leeping.chieng@fbol.com</span>
             </div>
           </div>
 

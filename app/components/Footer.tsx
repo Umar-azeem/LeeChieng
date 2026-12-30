@@ -123,10 +123,10 @@ export default function Footer() {
               unoptimized
             />
             <Link
-              href="mailto:LChieng@gmccloan.com"
+              href="mailto:leeping.chieng@fbol.com"
               className="break-all hover:text-gray-300 transition-colors"
             >
-              LChieng@gmccloan.com
+              leeping.chieng@fbol.com
             </Link>
           </p>
           <p className="mb-4 flex flex-row items-start gap-2">
